@@ -144,7 +144,7 @@ jobs:
           echo "REPO_LC=${GITHUB_REPOSITORY,,}" >> "$GITHUB_ENV"
 
       - name: Trigger rollout
-        uses: unitvectory-labs/kuberollouttrigger-action@3a4ddefe0b99b926e28a9b7c38032388979648fb # v0.4.1
+        uses: unitvectory-labs/kuberollouttrigger-action@e97df98d378b61c395d799ec8cb9557ab505656d # v0.4.2
         with:
           audience: ${{ secrets.KUBEROLLOUTTRIGGER_AUD }}
           url: ${{ secrets.KUBEROLLOUTTRIGGER_URL }}
